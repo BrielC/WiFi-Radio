@@ -11,3 +11,16 @@ https://www.radio-browser.info/map
 https://streamurl.link/country/
 
 https://www.worldsradio.com/
+
+
+WiFi logic:
+1. Up to 3 WiFi networks (slots 1, 2, 3) are saved in flash.
+2. At power-up the radio connects to the strongest saved
+   network that is in range.
+3. If none connects, the on-device WiFi setup starts.
+4. Holding the encoder button at power-up forces the setup.
+5. In the setup, after choosing a network you choose which
+   slot it goes in (overwriting what is there), then type
+   its password on LCD line 2.
+6. WiFi power saving is switched off (smoother streaming)
+   and a lost WiFi connection is restored automatically.
